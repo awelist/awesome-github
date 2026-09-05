@@ -1,4 +1,4 @@
-# Awesome GitHub [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome GitHub [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![DOI](https://zenodo.org/badge/1021709119.svg)](https://doi.org/10.5281/zenodo.19673353)  
 [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) &nbsp; 
@@ -75,10 +75,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome GitHub Actions](https://github.com/awesomelistsio/awesome-github-actions)**
-- **[Awesome CI](https://github.com/awesomelistsio/awesome-ci)**
-- **[Awesome DevOps](https://github.com/awesomelistsio/awesome-devops)**
-- **[Awesome Open Source](https://github.com/awesomelistsio/awesome-open-source)**
+- **[Awesome GitHub Actions](https://github.com/brandonhimpfen/awesome-github-actions)**
+- **[Awesome CI](https://github.com/brandonhimpfen/awesome-ci)**
+- **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)**
+- **[Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source)**
   
 ## Contribute
 
