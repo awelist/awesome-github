@@ -52,6 +52,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [GitHub Actions](https://github.com/awesomelistsio/awesome-github-actions) – Automate workflows directly on GitHub.
 - [Dependabot](https://github.com/dependabot) – Automatically update dependencies in GitHub repositories.
 - [Mergify](https://mergify.io/) – Automate pull request merging and rules.
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on the best of 15+ compute providers, chosen per job on price and speed, with a one-line `runs-on` change.
 
 ## Project Management
 
