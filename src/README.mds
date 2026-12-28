@@ -1,41 +1,77 @@
-doc "Awesome Name" {
+doc "Awesome GitHub" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021709119.svg)](https://doi.org/10.5281/zenodo.19673353) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality tools, resources, libraries, and guides for working with GitHub as a platform for code hosting, collaboration, automation, and project management.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [GitHub Docs](https://docs.github.com/) – Official documentation for all GitHub features.
+    | - [GitHub API](https://docs.github.com/en/rest) – REST API documentation.
+    | - [GitHub GraphQL API](https://docs.github.com/en/graphql) – GraphQL API for advanced queries.
+    | - [GitHub CLI](https://cli.github.com/) – Command-line interface for managing GitHub repositories.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "APIs & SDKs" {
+    | - [Octokit](https://github.com/octokit) – Official GitHub SDKs and libraries for REST and GraphQL APIs.
+    | - [PyGitHub](https://github.com/PyGithub/PyGithub) – Python library for GitHub REST API.
+    | - [Hub](https://github.com/github/hub) – GitHub command-line tool.
+    | - [ghapi](https://github.com/fastai/ghapi) – Fast Pythonic interface to the GitHub API.
+  }
+
+  section "Development Tools" {
+    | - [GitHub Desktop](https://desktop.github.com/) – Official GUI client for GitHub on Windows and macOS.
+    | - [GitKraken](https://www.gitkraken.com/) – Cross-platform Git GUI with GitHub integration.
+    | - [Fork](https://git-fork.com/) – Git client for Mac and Windows.
+  }
+
+  section "Automation & CI/CD" {
+    | - [GitHub Actions](https://github.com/awesomelistsio/awesome-github-actions) – Automate workflows directly on GitHub.
+    | - [Dependabot](https://github.com/dependabot) – Automatically update dependencies in GitHub repositories.
+    | - [Mergify](https://mergify.io/) – Automate pull request merging and rules.
+  }
+
+  section "Project Management" {
+    | - [ZenHub](https://www.zenhub.com/) – Agile project management within GitHub.
+    | - [GitHub Projects](https://github.com/features/project-management/) – Built-in GitHub project boards and automation.
+  }
+
+  section "Security & Compliance" {
+    | - [GitHub Security Advisories](https://github.com/advisories) – Official list of vulnerabilities and advisories.
+    | - [CodeQL](https://securitylab.github.com/tools/codeql) – Static analysis tool for security vulnerabilities.
+    | - [Snyk](https://snyk.io/) – Open source security integration with GitHub.
+  }
+
+  section "Data & Analytics" {
+    | - [GitHub Archive](https://www.gharchive.org/) – Historical GitHub event data for research and analysis.
+    | - [GitHub Stars Explorer](https://github.com/techgaun/github-stars) – Explore repositories starred by GitHub users.
+    | - [Star History](https://star-history.com/) – Visualize growth of GitHub stars over time.
+  }
+
+  section "Communities & Forums" {
+    | - [GitHub Community](https://github.community/) – Official GitHub discussion forum.
+    | - [r/github](https://www.reddit.com/r/github/) – Reddit community for GitHub-related topics.
+    | - [Stack Overflow: GitHub](https://stackoverflow.com/questions/tagged/github) – Technical Q&A for GitHub usage.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome GitHub Actions](https://github.com/awelist/awesome-github-actions)**
+    | - **[Awesome CI](https://github.com/awelist/awesome-ci)**
+    | - **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
+    | - **[Awesome Open Source](https://github.com/awelist/awesome-open-source)**
   }
 
   section "Contribute" {
@@ -46,16 +82,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
