@@ -1,30 +1,28 @@
-# Awesome GitHub [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome GitHub
 
-[![DOI](https://zenodo.org/badge/1021709119.svg)](https://doi.org/10.5281/zenodo.19673353) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1021709119.svg)](https://doi.org/10.5281/zenodo.19673353)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [APIs & SDKs](#apis-sdks)
+- [Development Tools](#development-tools)
+- [Automation & CI/CD](#automation-cicd)
+- [Project Management](#project-management)
+- [Security & Compliance](#security-compliance)
+- [Data & Analytics](#data-analytics)
+- [Communities & Forums](#communities-forums)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of high-quality tools, resources, libraries, and guides for working with GitHub as a platform for code hosting, collaboration, automation, and project management.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [APIs & SDKs](#apis--sdks)
-- [Development Tools](#development-tools)
-- [Automation & CI/CD](#automation--cicd)
-- [Project Management](#project-management)
-- [Security & Compliance](#security--compliance)
-- [Data & Analytics](#data--analytics)
-- [Communities & Forums](#communities--forums)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -81,7 +79,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Awesome CI](https://github.com/awelist/awesome-ci)**
 - **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
 - **[Awesome Open Source](https://github.com/awelist/awesome-open-source)**
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
