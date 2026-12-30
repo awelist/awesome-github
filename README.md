@@ -75,10 +75,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome GitHub Actions](https://github.com/awelist/awesome-github-actions)**
-- **[Awesome CI](https://github.com/awelist/awesome-ci)**
-- **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
-- **[Awesome Open Source](https://github.com/awelist/awesome-open-source)**
+- [Awesome GitHub Actions](https://github.com/awelist/awesome-github-actions)
+- [Awesome CI](https://github.com/awelist/awesome-ci)
+- [Awesome DevOps](https://github.com/awelist/awesome-devops)
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source)
 
 ## Contribute
 
